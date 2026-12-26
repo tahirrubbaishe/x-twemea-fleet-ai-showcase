@@ -73,3 +73,27 @@ X.TWEMEA — Unified AI Fleet Management, GPS Hardware Provisioning, Fuel &amp; 
 Interested in deploying **X.TWEMEA** for your fleet or reviewing a live sandbox walkthrough?
 * **Live Platform:** [https://twemea.com](https://twemea.com)
 * **Demo Access:** Contact the author for a scoped Fleet Manager sandbox account.
+
+## Platform Screenshots
+
+### 1. Historical Route Playback & Eco-Driving Telemetry
+<img width="1920" height="922" alt="01-dashboard-live-map" src="https://github.com/user-attachments/assets/68b5ae84-a072-413e-8bff-2f9466fd01f7" />
+
+### 2. RAG AI Fleet Copilot & In-Chat Quick Job Dispatch
+<img width="1920" height="917" alt="02-ai-copilot-job-dispatch" src="https://github.com/user-attachments/assets/2c65b5f3-c1d9-40ad-946c-669b68d57d06" />
+
+### 3. Enterprise Reports & Maintenance Cost Analytics
+<img width="1920" height="929" alt="03-reports-analytics" src="https://github.com/user-attachments/assets/bdb71ea1-58c6-440b-8b94-e55b56b01a3d" />
+
+### 4. Zero-Touch GPS Device Provisioning & GPRS SMS Configurator
+<img width="1919" height="921" alt="04A-gps-provisioning-commands" src="https://github.com/user-attachments/assets/6128ad0f-0cde-46b2-8a74-48f386f85817" />      
+
+### 5. Remote Hardware Command Center (Engine Cut / Live Ping / Custom GPRS)
+<img width="1920" height="915" alt="04B-gps-provisioning-commands" src="https://github.com/user-attachments/assets/a9e4ce7e-6d6e-4be8-814f-a596561f1d79" />
+
+### 6. Executive Daily Fleet Health & Alert Digest (PDF Export)
+<img width="1920" height="912" alt="05-daily-digest-audit-log" src="https://github.com/user-attachments/assets/eed5a9f2-2fe8-4ca3-bc29-033b9c768835" />
+
+### 7. Multi-Stage Workshop Kanban & ERP Operations
+<img width="1920" height="916" alt="06-eco-driving-workshop" src="https://github.com/user-attachments/assets/026d70ee-a51a-4219-ba0e-b8d6531add76" />
+
